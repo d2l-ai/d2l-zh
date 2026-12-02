@@ -147,7 +147,7 @@ cd mxnet
 ```
 
 
-注意：如果没有安装`unzip`，则可以通过运行`sudo apt install unzip`进行安装。
+注意：如果没有安装`unzip`，则可以通过运行`sudo apt install unzip`进行安装。在openSUSE上，可以通过运行`sudo zypper install unzip`进行安装。
 
 :end_tab:
 
@@ -162,7 +162,7 @@ cd pytorch
 ```
 
 
-注意：如果没有安装`unzip`，则可以通过运行`sudo apt install unzip`进行安装。
+注意：如果没有安装`unzip`，则可以通过运行`sudo apt install unzip`进行安装。在openSUSE上，可以通过运行`sudo zypper install unzip`进行安装。
 
 :end_tab:
 
@@ -177,7 +177,7 @@ cd tensorflow
 ```
 
 
-注意：如果没有安装`unzip`，则可以通过运行`sudo apt install unzip`进行安装。
+注意：如果没有安装`unzip`，则可以通过运行`sudo apt install unzip`进行安装。在openSUSE上，可以通过运行`sudo zypper install unzip`进行安装。
 
 :end_tab:
 
@@ -192,7 +192,7 @@ cd paddle
 ```
 
 
-注意：如果没有安装`unzip`，则可以通过运行`sudo apt install unzip`进行安装。
+注意：如果没有安装`unzip`，则可以通过运行`sudo apt install unzip`进行安装。在openSUSE上，可以通过运行`sudo zypper install unzip`进行安装。
 
 :end_tab:
 

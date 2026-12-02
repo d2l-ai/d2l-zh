@@ -29,6 +29,13 @@ sudo apt-get install texlive-full
 sudo apt-get install librsvg2-bin
 ```
 
+在openSUSE可以这样安装。
+
+```
+sudo zypper install texlive-scheme-full
+sudo zypper install rsvg-convert
+```
+
 ```
 wget https://github.com/adobe-fonts/source-han-sans/releases/download/2.004R/SourceHanSansSC.zip
 wget -O SourceHanSerifSC.zip https://github.com/adobe-fonts/source-han-serif/releases/download/2.001R/09_SourceHanSerifSC.zip
